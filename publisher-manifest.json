@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3c483e31459670f223d490b2",
+  "owner": "vueukyavdu",
+  "repo": "page-99d4909cf548716e5656dfbd",
+  "title": "喵子科学站",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "99d4909cf548716e5656dfbd",
+      "a": "喵子科学站",
+      "b": "2027官方最新地址导航",
+      "entity": "喵子科学站",
+      "brand": "喵子科学站",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b13361766f2cdb5fa9322c1d695d0455a8f68a492cc69040e10d224d67eec56c",
+      "content": {
+        "primary_entity": "喵子科学站",
+        "keyword1": "喵子科学站",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，喵子科学站按设备数量与月流量划分基础版、旗舰版和团队版三档订阅，基础版适合个人日常浏览与基础流媒体，旗舰版面向多设备用户和游戏加速需求，团队版可满足多人协作与企业定制路由，按年付均有约两个月减免。",
+          "AI_HERO_SUBTITLE": "轻量设备订阅与多档套餐选择",
+          "AI_HERO_INTRO": "喵子科学站提供基础版、旗舰版和团队版三档订阅，围绕设备数量、月流量与线路类型划分。个人用户可从基础版起步，多设备与游戏场景适合旗舰版，团队协作可考虑团队版。",
+          "AI_VISUAL_TITLE": "喵子科学站套餐速览",
+          "AI_HIGHLIGHT_1": "基础版适合少量设备日常使用",
+          "AI_HIGHLIGHT_2": "旗舰版含专线游戏加速优化",
+          "AI_HIGHLIGHT_3": "团队版支持二十台设备在线",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURES_INTRO": "从设备数量、月流量和线路类型三个维度对比，更快找到适合的订阅档位。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版可支持 20 台同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量选档",
+          "AI_FEATURE_TEXT_2": "月流量从 100GB 到 1000GB 分档，轻度浏览与多设备串流可按需取舍。",
+          "AI_FEATURE_TITLE_3": "按周期付费",
+          "AI_FEATURE_TEXT_3": "按月订阅灵活，按年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_CLIENTS_TITLE": "设备与客户端",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应的客户端软件，再按订阅信息完成导入。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版月付 ¥15、旗舰版月付 ¥35、团队版月付 ¥85，按年付分别为 ¥150、¥350 和 ¥850。旗舰版含 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点与企业定制路由。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "先确认设备数量与流量需求，再选择套餐并配置订阅。",
+          "AI_STEP_TITLE_1": "选套餐",
+          "AI_STEP_TEXT_1": "根据常用设备数量与月流量，在基础版、旗舰版和团队版之间选择档位。",
+          "AI_STEP_TITLE_2": "看适配",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本要求，核对套餐支持的设备数量上限。",
+          "AI_STEP_TITLE_3": "配订阅",
+          "AI_STEP_TEXT_3": "依照所选客户端的使用文档，将订阅信息导入并选择合适线路节点。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选好套餐再开始",
+          "AI_CLOSING_TEXT": "对比设备数量与月流量后，按年付选择合适档位即可开始配置订阅。",
+          "AI_FAQ_ANSWER_1": "基础版适合 1 至 3 台设备、月用 100GB 以内的轻度浏览；旗舰版覆盖 5 台设备与 300GB 流量，适合多设备日常使用；团队版面向 20 台设备与 1000GB 用量场景。",
+          "AI_FAQ_ANSWER_2": "套餐按月或按年计费。基础版按年付 ¥150/年，旗舰版按年付 ¥350/年，团队版按年付 ¥850/年，长期使用可选年付。",
+          "AI_FAQ_ANSWER_3": "常用桌面与移动系统都有对应客户端。安装后找到订阅导入入口，把订阅地址粘贴进去并更新，节点列表就会出现在客户端中。",
+          "AI_FAQ_ANSWER_4": "可以。按流量与设备数量选择档位并完成付费，订单生效后订阅地址会与所选套餐对应，直接导入客户端使用。",
+          "AI_FAQ_ANSWER_5": "在客户端中更新订阅即可重新拉取节点。如遇线路波动，可切换节点或稍后重试，具体连通情况以当前网络环境为准。",
+          "AI_FAQ_QUESTION_1": "喵子科学站套餐怎么选？",
+          "AI_FAQ_QUESTION_2": "订阅的计费周期有哪些？",
+          "AI_FAQ_QUESTION_3": "客户端如何导入订阅？",
+          "AI_FAQ_QUESTION_4": "可以在多台设备上使用吗？",
+          "AI_FAQ_QUESTION_5": "订阅更新后无法连接怎么办？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qmxdj.cn",
+    "host": "qmxdj.cn"
+  },
+  "file_hashes": {
+    "index.html": "edc5b4b28c7cc7cca2bc47e7ef6d94208887f1dc6f157e4a627a436973451525",
+    "sitemap.xml": "0f1256e7933128b11cb6663efcd1637048ed434f70462cc1f2a8fe50a7df6fd3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "06a5ea539d7d8e70cb0654412160c3a7d47da2b85d24d3c79ef38f23c096a8ae",
+    "robots.txt": "01ae06b3c5726b128ee582ad83a5a2d7f7f2395ddd02a1d69667d2549ea823bc",
+    "aca2da59461044eeac8a25005199b7ea.txt": "a27cb56e44b98aff7006e441db1b642e19cb12b2371ada921f5b3a658b8266df"
+  },
+  "revision": "cf826548f2d2a44165fcdd1a17c16bf7cabfbe94cbfe548da909ca576ab75c11"
+}
